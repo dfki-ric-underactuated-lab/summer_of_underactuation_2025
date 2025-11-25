@@ -4,7 +4,7 @@ author: Shubham Vyas, Dennis Mronga
 github: https://github.com/dfki-ric-underactuated-lab/
 ---
 
-![Summer of Underactuation 2024 Group Photo (left to right: )](static/figures/summer_of_underactuation_2024.png)
+![Summer of Underactuation 2025 Group Photo (left to right: )](static/figures/summer_of_underactuation_2025.png)
 
 # Event Summary
 
