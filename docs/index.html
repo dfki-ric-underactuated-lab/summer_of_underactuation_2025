@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <meta name="author" content="Shubham Vyas, Dennis Mronga" />
+  <title>Summer of Underactuation 2025</title>
+  <style>
+    
+  </style>
+  <link rel="stylesheet" href="style.css" />
+  <!--[if lt IE 9]>
+    <script src="//cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.3/html5shiv-printshiv.min.js"></script>
+  <![endif]-->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">Summer of Underactuation 2025</h1>
+<p class="author">Shubham Vyas, Dennis Mronga</p>
+</header>
+<div class="header_links">
+  <a href="https://github.com/dfki-ric-underactuated-lab/"><i class="fa fa-github" style="font-size:36px; padding:1em;"></i></a>
+  <!-- <a href="https://github.com/dfki-ric-underactuated-lab/"><i class="fa fa-file-pdf-o" style="font-size:36px; padding:1em;"></i></a> -->
+</div>
+<!-- <div class="video-wrapper">
+  <iframe width="560" height="315" src="https://www.youtube.com/embed/" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div> -->
+<figure>
+<img src="static/figures/summer_of_underactuation_2024.png"
+alt="Summer of Underactuation 2024 Group Photo (left to right: )" />
+<figcaption aria-hidden="true">Summer of Underactuation 2024 Group Photo
+(left to right: )</figcaption>
+</figure>
+<h1 id="event-summary">Event Summary</h1>
+<p>The <a
+href="https://robotik.dfki-bremen.de/en/research/research-facilities-labs/underactuated-lab/">Underactuated
+Lab</a> at <a
+href="https://robotik.dfki-bremen.de/en/startpage.html">DFKI Robotics
+Innovation Center</a> is committed to pushing the limits of our robots
+to achieve animal-like physical/athletic intelligence. Our lab generally
+hosts a bunch of exchange students with diverse backgrounds from all
+over Europe with a shared vision of developing athletic intelligence for
+underactuated robotic systems. The Summer of Underactuation 2024 event
+intends to highlight the scientific work of the exchange students
+working with the underactuated lab to everyone working at DFKI-RIC. We
+would like to invite you to join us on 31st July 2024 (Wednesday) from
+14:00 to 17:00 in the B0.10 seminar room to enjoy (among others)
+quadruped locomotion in uneven terrain, real-time obstacle detection for
+a parkour hopping robot, monkey-like brachiation movements, humanoid
+state estimation, and optimal pendulum swing-up. Free pizzas will be
+provided for all the attendees afterwards.</p>
+<table>
+<colgroup>
+<col style="width: 13%" />
+<col style="width: 39%" />
+<col style="width: 47%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Time Slot</th>
+<th>Presentation</th>
+<th>Speakers</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>13:00 – 13:05</td>
+<td>Welcome Note</td>
+<td>Prof. Frank Kirchner</td>
+</tr>
+<tr class="even">
+<td>13:05 – 13:15</td>
+<td>Underactuated Lab Introduction</td>
+<td>Shubham Vyas</td>
+</tr>
+<tr class="odd">
+<td>13:15 – 14:00</td>
+<td>Presentations</td>
+<td>Blanka Burchard, Ahmad Baker, Lukas Skuras</td>
+</tr>
+<tr class="even">
+<td>14:00 – 14:15</td>
+<td>Coffee break</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>14:15 – 15:15</td>
+<td>Presentations</td>
+<td>Adrian Danzglock, Jakob Middelberg, Maximilian Jahn</td>
+</tr>
+<tr class="even">
+<td>15:15 – 15:45</td>
+<td>Demo session</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>15:45 – 15:45</td>
+<td>Late Lunch + Poster Session</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h1 id="event-proceedings">Event Proceedings</h1>
+<p>In the following, you can find the proceedings from the event with
+the talks and abstracts.</p>
+<h2 id="foreword-by-prof.-frank-kirchner">Foreword by Prof. Frank
+Kirchner</h2>
+<p>Prof. Frank Kirchner gives a forword and explains the idea of the
+Underactuated Lab.</p>
+<h2 id="underactuated-lab-introduction-by-shubham-vyas">Underactuated
+Lab Introduction by Shubham Vyas</h2>
+<p><a href="static/presentations/foreword.pdf"><img
+src="static/figures/foreword.png" /></a></p>
+<h2
+id="contact-implicit-control-for-a-vertical-hopper-by-blanka-burchard">Contact-Implicit
+Control for a Vertical Hopper by Blanka Burchard</h2>
+<p><strong>Abstract</strong> Legged robots offer promising mobility in
+complex environments but pose significant control challenges due to
+their nonlinear, hybrid dynamics. Model Predictive Control (MPC) is
+widely used but struggles with high computational costs due to nonlinear
+contact models, often relying on predefined contact sequences that limit
+optimality. Contact-implicit methods address this by encoding contact
+modes through the Signorini condition, integrating contact constraints
+directly into the system dynamics and reducing numerical complexity.
+However, strict linear complementarity can hinder contact transitions,
+trapping the system in initial contact states. Relaxation methods enable
+dynamic discovery of contacts but may compromise realism. This thesis
+explores a contact-implicit controller for a vertical hopper that
+autonomously discovers contact modes without predefined sequences or
+footholds. It uses a multiple shooting iLQR approach, combining hard
+contact modeling in the rollout with a relaxed backward pass, balancing
+realism and adaptability.</p>
+<p><a href="static/presentations/blanka.pdf"><img
+src="static/figures/blanka.png" /></a></p>
+<h2 id="pull-up-with-humanoid-upper-body-by-ahmad-baker">Pull-up with
+Humanoid Upper Body by Ahmad Baker</h2>
+<p><strong>Abstract</strong> In recent years, humanoid robots have made
+great progress in dynamic control and in using high-torque electric
+motors with low gear reduction. These advances allow them to perform
+complex movements that require high power density, coordination, and
+precision, preparing them for tasks in industry, rehabilitation, and
+everyday assistance. This master’s thesis focuses on developing a
+humanoid upper body capable of performing pull-ups with at least 40 kg
+of load. The goal is to improve the power density and dynamic
+capabilities of robots, expanding their possible applications. The
+research includes the mechanical design with structural optimization,
+drive system design, and basic control of the system. The results help
+prepare robots for demanding tasks in rehabilitation, sports, and daily
+life.</p>
+<h2
+id="hydrobatic-maneuvers-and-control-of-a-small-weight-auv-by-lukas-skuras">Hydrobatic
+maneuvers and control of a small weight AUV by Lukas Skuras</h2>
+<p><strong>Abstract</strong> The field of Hydrobatics presents
+formidable engineering challenges for underwater robotics. Previous work
+has shown autonomous underwater vehicles (AUVs), capable of performing
+various maneuvers with optimal control solutions. However, these AUVs
+are still unfit for tight spaces and fast maneuvers. A metric of
+maneuverability is the thrust-to-weight ratio (thrust by gravitational
+force), of which most AUVs show less than 1. This Thesis will show, that
+improved hydrobatic maneuvers and even jumps out of water (multi-domain
+trajectories) are possible. For this, the high thrust-to-weight (&gt; 4)
+AUV “Arrow” will be used as hardware, together with optimal control
+methods. These consist of trajectory generation via direct transcription
+and time-varying linear quadratic regulators (TVLQR) for stabilization.
+The System will be validated, first in simulation and afterwards with
+real-world tests. Trajectories include a change of orientation (inverted
+pendulum), circular motion (“loopings”), and jumps out of water with
+planned ballistic flights.</p>
+<p><a href="static/presentations/lukas.pdf"><img
+src="static/figures/lukas.png" /></a></p>
+<h2
+id="footstep-planning-from-vision-using-reinforcement-learning-by-adrian-danzglock">Footstep
+Planning from Vision Using Reinforcement Learning by Adrian
+Danzglock</h2>
+<p><strong>Abstract</strong> This thesis explores the development of a
+reinforcement learning (RL) policy for generating traversable footstep
+sequences directly from point cloud data. The proposed method aims to
+enable a robot to navigate environments with discontinuous but
+traversable surfaces, such as a Chinese garden with stepping stones
+surrounded by non-traversable terrain. For benchmarking, a baseline
+approach will be implemented, combining elevation mapping, clustering,
+RANSAC-based plane estimation, and mixed-integer linear programming
+(MILP) to solve the 3D footstep placement problem. The RL policy will be
+trained to identify feasible footholds and plan a safe walking path,
+leveraging visual perception to handle complex terrain geometry. The
+ultimate goal is a vision-based footstep planner capable of robust,
+real-time decision-making in irregular natural environments</p>
+<p><a href="static/presentations/adrian.pdf"><img
+src="static/figures/adrian.png" /></a></p>
+<h2
+id="footstep-planning-from-vision-using-reinforcement-learning-by-jakob-middelberg">Footstep
+Planning from Vision Using Reinforcement Learning by Jakob
+Middelberg</h2>
+<p><strong>Abstract</strong> Quadratic Programs (QPs) are widely used in
+optimization-based control for walking robots, especially Model
+Predictive Control (MPC) and Whole-Body Control (WBC). The controller
+design requires the selection of a suitable QP formulation and QP-Solver
+to compute the desired control output efficiently. While general
+performance benchmarks exist for QP-Solvers, there aren’t many studies
+that compare optimal formulations, computational hardware and solver
+performance. This work focuses on comparing dense and sparse QP
+formulations alongside multiple solving methods on different hardware
+architectures, examining the computational efficiency in dynamic walking
+of four-legged robots using MPC. In order to enable a cross-hardware
+comparison, a Solve Frequency per Watt (SFPW) metric is introduced as a
+performance measure. The benchmarks also extends to WBC, which is used
+for trajectory stabilization on the quadruped at DFKI. As a result, this
+works findings serve as a practical guideline on which formulations,
+solvers and computational hardware to choose in order to achieve maximum
+efficiency, thereby enabling an extended range and more versatile
+movements for quadrupedal robots</p>
+<p><a href="static/presentations/jakob.pdf"><img
+src="static/figures/jakob.png" /></a></p>
+<h2
+id="footstep-planning-for-bipedal-robot-hyper-1-by-maximilian-jahn">Footstep
+Planning for Bipedal Robot HyPer-1 by Maximilian Jahn</h2>
+<p><strong>Abstract</strong> This thesis presents a comparative study of
+two different footstep planning approaches for DFKI´s bipedal research
+platform HyPer-1: a heuristic method based on the principles outlined by
+Marc Raibert and a model-based method using the 3D Linear Inverted
+Pendulum Model (3D LIPM). The goal is to achieve robust and adaptive
+bipedal locomotion by generating feasible step and gait sequences based
+on user input in the form of velocity commands. Both planners are first
+developed and tested in simulation and then integrated into the control
+framework of the HyPer-1 bipedal robot. The thesis evaluates the
+trade-offs between the reactive simplicity of heuristic planning and the
+precision of model-based strategies, offering insight into real world
+applications of bipedal legged locomotion.</p>
+<p><a href="static/presentations/max.pdf"><img
+src="static/figures/max.png" /></a></p>
+<h2
+id="state-estimation-of-the-bipedal-robot-hyper-1-by-christoph-mueller">State
+Estimation of the Bipedal Robot HyPer-1 by Christoph Mueller</h2>
+<p><strong>Abstract</strong> This thesis presents the design and
+implementation of a real-time state estimation algorithm for the bipedal
+research platform HyPer-1 based on an Extended Kalman Filter (EKF). The
+EKF estimates the robot’s complete state that consists of base pose,
+linear velocity, orientation, and foot positions exclusively from
+proprioceptive sensor data. IMU measurements are used as inputs for the
+EKF prediction step, while joint encoder data is used in the update step
+for leg odometry based corrections. Additionally, a contact detection
+algorithm based on estimated joint torques determines which feet are in
+contact with the ground and are subsequently considered in the leg
+odometry. This integration enables robust estimation without reliance on
+exteroceptive sensor data. The proposed approach is validated through
+quantitative comparison against both ground-truth motion capture data
+and the robot’s onboard filtering systems.</p>
+<p><a href="static/presentations/christoph.pdf"><img
+src="static/figures/christoph.png" /></a></p>
+<footer>
+  <img src="static/ulab.gif" style="width:250px">
+  <img src="static/logo.svg" style="width:250px">
+</footer>
+</body>
+</html>
